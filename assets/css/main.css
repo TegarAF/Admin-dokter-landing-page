@@ -1727,3 +1727,45 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+/* ==================================================
+   FIX WHY US SECTION (MEDILAB CUSTOM)
+   ================================================== */
+
+/* Pastikan semua kolom stretch */
+.hero .content.row {
+  align-items: stretch;
+}
+
+/* Samakan tinggi semua box */
+.hero .content .col-lg-4,
+.hero .content .col-xl-4 {
+  display: flex;
+}
+
+/* WHY BOX (BIRU) */
+.hero .content .why-box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 420px; /* MEMANJANGKAN BOX BIRU */
+}
+
+/* Dorong tombol ke bawah */
+.hero .content .why-box .text-center {
+  margin-top: auto;
+}
+
+/* ICON BOX */
+.hero .content .icon-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+/* Optional: samakan tinggi icon box dengan why-box */
+@media (min-width: 992px) {
+  .hero .content .icon-box {
+    min-height: 420px;
+  }
+}

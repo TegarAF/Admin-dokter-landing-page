@@ -15,8 +15,8 @@ if($username == "admin" && $password == "admin123"){
     $_SESSION['username'] = $username;
     $_SESSION['status'] = "login";
  
-    // Alihkan ke halaman admin
-    header("location:admin_poli.php");
+    // Alihkan ke halaman admin dashboard
+    header("location:admin_dashboard.php");
  
 }else{
     // Jika salah, kembalikan ke login dengan pesan gagal

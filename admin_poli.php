@@ -26,7 +26,12 @@ if($_SESSION['status'] != "login"){ header("location:login.php?pesan=belum_login
             <div>
                 <a href="pendaftaran.php" class="btn btn-light btn-sm" target="_blank">Form Daftar</a>
                 <a href="layar_antrian.php" class="btn btn-warning btn-sm" target="_blank">Layar TV</a>
-                <a href="riwayat_pasien.php" class="btn btn-success btn-sm ms-2">Arsip Pasien</a>
+               <a href="riwayat_pasien.php"
+   class="btn btn-success btn-sm ms-2"
+   id="btn-arsip">
+   Arsip Pasien
+</a>
+
                 <a href="logout.php" class="btn btn-danger btn-sm ms-2">Logout</a>
             </div>
         </div>
@@ -65,6 +70,13 @@ if($_SESSION['status'] != "login"){ header("location:login.php?pesan=belum_login
         setInterval(function(){
             loadTabel();
         }, 2000); 
+    });
+    // Ensure Arsip Pasien button reliably navigates to riwayat_pasien.php
+    document.addEventListener('click', function(e){
+        if(e.target && (e.target.id === 'btn-arsip' || e.target.closest && e.target.closest('#btn-arsip'))){
+            e.preventDefault();
+            window.location.href = 'riwayat_pasien.php';
+        }
     });
 </script>
 

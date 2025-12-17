@@ -81,24 +81,10 @@
             <li><a href="#services">Services</a></li>
             <li><a href="#departments">Departments</a></li>
             <li><a href="#doctors">Doctors</a></li>
-            <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Dropdown 1</a></li>
-                <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                  <ul>
-                    <li><a href="#">Deep Dropdown 1</a></li>
-                    <li><a href="#">Deep Dropdown 2</a></li>
-                    <li><a href="#">Deep Dropdown 3</a></li>
-                    <li><a href="#">Deep Dropdown 4</a></li>
-                    <li><a href="#">Deep Dropdown 5</a></li>
-                  </ul>
-                </li>
-                <li><a href="#">Dropdown 2</a></li>
-                <li><a href="#">Dropdown 3</a></li>
-                <li><a href="#">Dropdown 4</a></li>
-              </ul>
+            
             </li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="admin_dashboard.php">Admin Dashboard</a></li>
           </ul>
           <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
@@ -121,51 +107,68 @@
       <div class="container position-relative">
 
         <div class="welcome position-relative" data-aos="fade-down" data-aos-delay="100">
-          <h2>SELAMAT DATANG DI SIMRS</h2>
+          <h2>SELAMAT DATANG DI SIM-RS HOKYA </h2>
           <p>Sistem Informasi Manajemen Rumah Sakit Terpadu - Melayani dengan Sepenuh Hati.</p>
         </div><!-- End Welcome -->
 
-        <div class="content row gy-4">
-          <div class="col-lg-4 d-flex align-items-stretch">
-            <div class="why-box" data-aos="zoom-out" data-aos-delay="200">
-              <h3>Kenapa Memilih Kami?</h3>
-              <p>
-                Kami memiliki dokter spesialis berpengalaman, fasilitas medis modern, dan sistem pendaftaran online yang cepat tanpa antri lama.
-              </p>
-              <div class="text-center">
-                <a href="#about" class="more-btn"><span>Learn More</span> <i class="bi bi-chevron-right"></i></a>
-              </div>
-            </div>
-          </div><!-- End Why Box -->
+       <div class="content row gy-4 align-items-stretch">
 
-          <div class="col-lg-8 d-flex align-items-stretch">
-            <div class="d-flex flex-column justify-content-center">
-              <div class="row gy-4">
+  <!-- WHY BOX (BIRU) -->
+  <div class="col-lg-4 d-flex align-items-stretch">
+    <div class="why-box blue-box" data-aos="zoom-out" data-aos-delay="200">
+      <h3>Kenapa Memilih Kami?</h3>
+      <p>
+        Kami memiliki dokter spesialis berpengalaman, fasilitas medis modern,
+        dan sistem pendaftaran online yang cepat tanpa antri lama.
+      </p>
+      <div class="text-center mt-auto">
+        <a href="#about" class="more-btn">
+          <span>Learn More</span>
+          <i class="bi bi-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- END WHY BOX -->
 
-                <div class="col-xl-4 d-flex align-items-stretch">
-  <div class="icon-box position-relative" data-aos="zoom-out" data-aos-delay="300">
-    <i class="bi bi-clipboard-data"></i> <h4>Pendaftaran Online</h4>
-    <p>Ambil nomor antrian dari rumah. Cepat, mudah, dan bebas antri lama di loket.</p>
-    <a href="pendaftaran.php" class="stretched-link"></a>
+  <!-- RIGHT SIDE -->
+  <div class="col-lg-8 d-flex align-items-stretch">
+    <div class="d-flex flex-column justify-content-center w-100">
+      <div class="row gy-4 align-items-stretch">
+
+        <!-- ICON BOX 1 -->
+        <div class="col-xl-4 d-flex align-items-stretch">
+          <div class="icon-box position-relative">
+            <i class="bi bi-clipboard-data"></i>
+            <h4>Pendaftaran Online</h4>
+            <p>
+              Ambil nomor antrian dari rumah. Cepat, mudah, dan bebas antri lama
+              di loket.
+            </p>
+            <a href="pendaftaran.php" class="stretched-link"></a>
+          </div>
+        </div>
+
+        <!-- ICON BOX 2 -->
+        <div class="col-xl-4 d-flex align-items-stretch">
+          <div class="icon-box position-relative">
+            <i class="bi bi-person-lines-fill"></i>
+            <h4>Dokter Kami</h4>
+            <p>
+              Cek profil dan jadwal praktek dokter spesialis kami sebelum Anda
+              berkunjung.
+            </p>
+            <a href="#doctors" class="stretched-link"></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
   </div>
-</div><div class="col-xl-4 d-flex align-items-stretch">
-  <div class="icon-box position-relative" data-aos="zoom-out" data-aos-delay="400">
-    <i class="bi bi-person-lines-fill"></i> <h4>Jadwal Dokter</h4>
-    <p>Cek profil dan jadwal praktek dokter spesialis kami sebelum Anda berkunjung.</p>
-    <a href="#doctors" class="stretched-link"></a>
-  </div>
-</div><div class="col-xl-4 d-flex align-items-stretch">
-  <div class="icon-box position-relative" data-aos="zoom-out" data-aos-delay="500">
-    <i class="bi bi-hospital-fill"></i> <h4>IGD & Layanan 24 Jam</h4>
-    <p>Unit Gawat Darurat dan Apotek kami siap melayani kebutuhan medis Anda kapan saja.</p>
-    <a href="#contact" class="stretched-link"></a>
-  </div>
+  <!-- END RIGHT SIDE -->
+
 </div>
 
-              </div>
-            </div>
-          </div>
-        </div><!-- End  Content-->
 
       </div>
 
@@ -601,47 +604,7 @@
 
     </section><!-- /Gallery Section -->
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
 
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Hubungi Kami</h2>
-        <p>Kami siap melayani Anda. Silakan datang langsung atau hubungi kontak di bawah ini.</p>
-      </div>
-
-      <div class="mb-5" data-aos="fade-up" data-aos-delay="200">
-        <iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.666427009761!2d106.82496411476886!3d-6.175110295529143!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d2e764537d%3A0x8cc1364df6ed1079!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1645426982436!5m2!1sid!2sid" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>Lokasi</h3>
-                <p>Jl. Kesehatan No. 123, Surabaya, Jawa Timur</p>
-              </div>
-            </div>
-          </div><div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>Telepon Darurat (IGD)</h3>
-                <p>+62 812 3456 7890</p>
-              </div>
-            </div>
-          </div><div class="col-lg-4">
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>Email</h3>
-                <p>info@rshokya.com</p>
-              </div>
-            </div>
-          </div></div>
 
       </div>
 
@@ -665,13 +628,28 @@
             <p class="mt-3"><strong>Telepon:</strong> <span>+62 812 3456 7890</span></p>
             <p><strong>Email:</strong> <span>info@rshokya.com</span></p>
           </div>
-          <div class="social-links d-flex mt-4">
-            <a href="#"><i class="bi bi-twitter-x"></i></a>
-            <a href="#"><i class="bi bi-facebook"></i></a>
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-linkedin"></i></a>
-          </div>
-        </div>
+<div class="social-links d-flex mt-4">
+  <!-- Twitter / X ITS -->
+  <a href="https://twitter.com/its_campus" target="_blank">
+    <i class="bi bi-twitter-x"></i>
+  </a>
+
+  <!-- Facebook ITS -->
+  <a href="https://www.facebook.com/InstitutTeknologiSepuluhNopember/posts/itsupdateteknologi-kedokteran-proudly-presenthallo-sobat-campus%EF%B8%8Fteknologi-kedokt/6098893096817140/" target="_blank">
+    <i class="bi bi-facebook"></i>
+  </a>
+
+  <!-- Instagram Teknologi Kedokteran ITS -->
+  <a href="https://www.instagram.com/its_teknologikedokteran?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+    <i class="bi bi-instagram"></i>
+  </a>
+
+  <!-- LinkedIn ITS -->
+  <a href="https://www.linkedin.com/school/institut-teknologi-sepuluh-nopember/" target="_blank">
+    <i class="bi bi-linkedin"></i>
+  </a>
+</div>
+
 
         <div class="col-lg-3 col-6 footer-links">
           <h4>Link Cepat</h4>
